@@ -8,7 +8,7 @@ Feito por [RonaldPaiva-Dev](https://github.com/RonaldPaiva-Dev).
 
 - Mostra a loja, o prazo e o passo a passo de cada oferta.
 - Guarda o que você já resgatou, salvou ou escondeu. Tudo fica no seu aparelho, e um código em Ajustes leva para outro.
-- Avisa quando começam as próximas entregas.
+- Mostra uma contagem regressiva para a próxima entrega.
 - Tem um catálogo de sites que dão ou anunciam jogos grátis.
 
 O resgate é sempre seu. O app não entra em contas nem pega jogos sozinho.
