@@ -4,6 +4,7 @@
 
 Primeira versão pública.
 
-- Avisa quando um jogo fica grátis na Epic Games, no GamerPower e em outras lojas.
+- Busca sozinho, com o app aberto, as ofertas novas da Epic Games e do GamerPower.
+- Traz também uma lista de outras fontes, atualizada em 27/12/2026.
 - Mostra até quando cada oferta vale e abre a página de resgate.
-- Disponível para Android (APK) e Windows (instalador).
+- Disponível para Android 7.0+ (APK) e Windows de 64 bits (instalador).
