@@ -1,0 +1,10 @@
+# A chave que assina o APK nunca vai para o repositório.
+instaladores/chave/
+*.p12
+*.jks
+*.keystore
+senha.txt
+
+*.apk
+*.exe
+*.idsig

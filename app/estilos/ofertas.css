@@ -1,0 +1,373 @@
+.barra {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.busca {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-radius: 12px;
+  padding: 0 14px;
+  background: var(--superficie);
+  color: var(--texto-suave);
+}
+
+.busca input {
+  flex: 1;
+  border: 0;
+  background: none;
+  height: 46px;
+  outline: 0;
+  font-size: 16px;
+  color: var(--texto);
+}
+
+.busca:focus-within {
+  outline: 2px solid var(--texto);
+  outline-offset: 1px;
+}
+
+.busca input::placeholder {
+  color: var(--texto-suave);
+  opacity: 1;
+}
+
+.mostrar-mais {
+  margin: 14px auto 0;
+  display: flex;
+}
+
+#lista-de-ofertas,
+#lista-de-fontes {
+  display: grid;
+  gap: 16px;
+  margin-top: 14px;
+}
+
+#lista-de-fontes {
+  margin-top: 0;
+}
+
+.tipos {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  border-bottom: 1px solid var(--borda);
+}
+
+.ordem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--texto-suave);
+  font-size: 0.92rem;
+}
+
+.contagem {
+  color: var(--texto-suave);
+  font-size: 0.9rem;
+  display: flex;
+  gap: 4px 12px;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.contagem:empty {
+  display: none;
+}
+
+.contagem svg {
+  display: inline;
+  width: 15px;
+  height: 15px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.4;
+  vertical-align: -2px;
+}
+
+.jogos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px 14px;
+}
+
+.jogo {
+  position: relative;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  gap: 10px;
+  align-content: start;
+}
+
+.capa {
+  all: unset;
+  cursor: pointer;
+  display: block;
+  border-radius: 10px;
+}
+
+.capa:focus-visible {
+  outline: 2px solid var(--texto);
+  outline-offset: 3px;
+}
+
+span.capa {
+  cursor: default;
+}
+
+.descricao {
+  display: grid;
+  gap: 3px;
+  align-content: start;
+}
+
+.jogo h3 button,
+.entrega h3 button {
+  all: unset;
+  cursor: pointer;
+  overflow-wrap: anywhere;
+  padding-block: 4px;
+  margin-block: -3px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.jogo h3 button:hover,
+.entrega h3 button:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.jogo h3 button:focus-visible,
+.entrega h3 button:focus-visible {
+  outline: 2px solid var(--texto);
+  outline-offset: 1px;
+  border-radius: 4px;
+}
+
+.acoes {
+  display: flex;
+  gap: 8px;
+}
+
+.acoes > * {
+  flex: 1;
+}
+
+.jogo .acoes .botao {
+  background: color-mix(in srgb, var(--cor-loja) 15%, var(--fundo));
+  color: var(--cor-loja);
+}
+
+.jogo .acoes .botao:hover {
+  background: var(--cor-loja);
+  color: var(--fundo);
+  filter: none;
+}
+
+.marcar {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 48px;
+  height: 48px;
+  border: 0;
+  background: none;
+  padding: 0;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  color: #fff;
+}
+
+.marcar svg {
+  width: 32px;
+  height: 32px;
+  padding: 7px;
+  border-radius: 50%;
+  background: #0f1013b8;
+  stroke-width: 2.6;
+  box-shadow: inset 0 0 0 1.5px #ffffff8c;
+}
+
+.marcar:hover svg {
+  background: var(--fundo);
+}
+
+.marcar[aria-pressed='true'] svg {
+  box-shadow: none;
+  background: var(--texto);
+  color: var(--fundo);
+}
+
+.marcar:focus-visible {
+  outline-offset: -3px;
+  border-radius: 12px;
+}
+
+.pego .capa,
+.pego .descricao {
+  opacity: 0.5;
+}
+
+.jogos.lista {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0;
+}
+
+.jogos.lista .jogo {
+  grid-template-columns: 112px minmax(0, 1fr);
+  grid-template-rows: auto;
+  gap: 10px 14px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--borda);
+  align-items: center;
+}
+
+.jogos.lista .acoes {
+  grid-column: 1/-1;
+}
+
+.jogos.lista .marcar {
+  position: static;
+  flex: none;
+  border-radius: 10px;
+  background: var(--superficie);
+  width: 48px;
+  height: 44px;
+}
+
+.jogos.lista .marcar svg {
+  background: none;
+  box-shadow: none;
+}
+
+.jogos.lista .marcar[aria-pressed='true'] {
+  background: var(--texto);
+}
+
+.entregas {
+  display: grid;
+}
+
+.entrega {
+  display: grid;
+  grid-template-columns: 128px minmax(0, 1fr);
+  gap: 10px 14px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--borda);
+  align-items: center;
+}
+
+.entrega .acoes {
+  grid-column: 1/-1;
+}
+
+.entrega .contagem-regressiva {
+  grid-column: 1/-1;
+  font-size: 1.75rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.1;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .jogo .capa img {
+    transition: opacity 0.15s;
+  }
+
+  .jogo .capa:hover img {
+    opacity: 0.85;
+  }
+}
+
+@media (max-width: 339px) {
+  .jogos:not(.lista) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (min-width: 620px) {
+  .jogos:not(.lista) {
+    grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+    gap: 30px 20px;
+  }
+
+  .jogos.lista .jogo,
+  .entrega {
+    grid-template-columns: 128px minmax(0, 1fr) auto;
+  }
+
+  .jogos.lista .acoes,
+  .entrega .acoes {
+    grid-column: auto;
+  }
+
+  .jogos.lista .acoes .botao,
+  .jogos.lista .acoes .botao-secundario,
+  .entrega .acoes > * {
+    white-space: nowrap;
+    flex: none;
+  }
+
+  .entrega .contagem-regressiva {
+    grid-column: 2;
+  }
+
+  .entrega .acoes {
+    grid-column: 3;
+    grid-row: 1 / span 2;
+  }
+
+  .entrega .capa {
+    grid-row: 1 / span 2;
+  }
+
+  .entrega:not(:has(.contagem-regressiva)) .capa,
+  .entrega:not(:has(.contagem-regressiva)) .acoes {
+    grid-row: 1;
+  }
+}
+
+@media (min-width: 980px) {
+  .barra .busca {
+    max-width: 420px;
+  }
+
+  .barra .botao-secundario {
+    margin-left: auto;
+  }
+
+  .jogos:not(.lista) {
+    grid-template-columns: repeat(auto-fill, minmax(232px, 1fr));
+    gap: 34px 22px;
+  }
+
+  .entrega {
+    grid-template-columns: 176px minmax(0, 1fr) minmax(210px, auto) auto;
+    gap: 24px;
+  }
+
+  .entrega .contagem-regressiva {
+    grid-column: 3;
+    grid-row: 1;
+  }
+
+  .entrega .acoes {
+    grid-column: 4;
+    grid-row: 1;
+  }
+
+  .entrega .capa {
+    grid-row: 1;
+  }
+}

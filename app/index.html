@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <title>FreeGameSpotter: jogos grátis para resgatar</title>
+    <meta
+      name="claude:search"
+      content="FreeGameSpotter: painel em português com os jogos grátis para resgatar agora na Steam, Epic, GOG, itch.io, consoles e Android, mais chaves com tarefas, sorteios e assinaturas. A pessoa filtra por loja e por jeito de pegar, vê prazo e contagem regressiva no horário de Brasília, marca o que já resgatou e consulta um catálogo de fontes. Visual escuro e limpo, com a foto oficial de cada jogo e uma cor para cada loja."
+    />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Figtree:wght@400..700&display=swap"
+    />
+    <link rel="stylesheet" href="estilos/base.css" />
+    <link rel="stylesheet" href="estilos/topo.css" />
+    <link rel="stylesheet" href="estilos/componentes.css" />
+    <link rel="stylesheet" href="estilos/vitrine.css" />
+    <link rel="stylesheet" href="estilos/ofertas.css" />
+    <link rel="stylesheet" href="estilos/ajustes.css" />
+    <link rel="stylesheet" href="estilos/fontes.css" />
+    <link rel="stylesheet" href="estilos/dialogos.css" />
+  </head>
+  <body>
+    <a class="pular" href="#conteudo">Pular para os jogos</a>
+    <header class="topo">
+      <div class="topo-conteudo">
+        <a class="marca" href="#agora" aria-label="FreeGameSpotter, ir para os jogos de agora">
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.4"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M12 3v11M7.5 9.5L12 14l4.5-4.5M3.5 14v6.5h17V14" />
+          </svg>
+          <b>FreeGameSpotter</b>
+        </a>
+        <nav class="abas" aria-label="Partes do app">
+          <a href="#agora" data-aba="agora">
+            <svg viewBox="0 0 24 24"><path d="M4 4h16v13l-3 3H7l-3-3zM8 8h8v6H8z" /></svg>
+            <span>Agora</span>
+          </a>
+          <a href="#em-breve" data-aba="em-breve">
+            <svg viewBox="0 0 24 24">
+              <circle cx="12" cy="13" r="8" />
+              <path d="M12 9v4l3 2M9 2h6" />
+            </svg>
+            <span>Em breve</span>
+          </a>
+          <a href="#meus" data-aba="meus">
+            <svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5" /></svg>
+            <span>Meus</span>
+          </a>
+          <a href="#fontes" data-aba="fontes">
+            <svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10" /></svg>
+            <span>Fontes</span>
+          </a>
+          <a href="#ajustes" data-aba="ajustes">
+            <svg viewBox="0 0 24 24">
+              <path d="M4 8h9M17 8h3M4 16h3M11 16h9" />
+              <circle cx="15" cy="8" r="2" />
+              <circle cx="9" cy="16" r="2" />
+            </svg>
+            <span>Ajustes</span>
+          </a>
+        </nav>
+        <claude-share class="partilhar"></claude-share>
+      </div>
+    </header>
+    <main id="conteudo" tabindex="-1"><p class="carregando">Abrindo os jogos grátis…</p></main>
+    <dialog id="detalhes" aria-labelledby="titulo-dos-detalhes"></dialog>
+    <dialog id="filtros" aria-label="Filtros"></dialog>
+    <div id="aviso" role="status" aria-live="polite" hidden></div>
+    <script type="module" src="js/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,271 @@
+.selecoes {
+  display: grid;
+  gap: 12px;
+}
+
+.selecoes label {
+  display: grid;
+  grid-template-columns: 72px minmax(0, 1fr);
+  align-items: center;
+  color: var(--texto-suave);
+}
+
+.selecoes select {
+  width: 100%;
+}
+
+dialog {
+  --superficie: #20232a;
+  --superficie-realce: #2b2f37;
+
+  border: 0;
+  padding: 0;
+  background: #15171b;
+  color: var(--texto);
+  width: 100%;
+  max-width: none;
+  max-height: 92dvh;
+  margin: auto 0 0;
+  border-radius: 18px 18px 0 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+}
+
+dialog::backdrop {
+  background: #000a;
+}
+
+.painel {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 18px 18px 28px;
+}
+
+.painel > * {
+  flex: none;
+}
+
+.painel-foto {
+  margin: -18px -18px 0;
+}
+
+.painel-foto .foto {
+  border-radius: 0;
+}
+
+.fechar {
+  position: sticky;
+  top: 10px;
+  align-self: flex-end;
+  margin: -6px -6px -56px 0;
+  z-index: 2;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 0;
+  background: #0f1013cc;
+  color: #fff;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+
+.painel-topo {
+  display: grid;
+  gap: 4px;
+}
+
+.painel-topo h2 {
+  font-size: 1.45rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  overflow-wrap: anywhere;
+}
+
+.painel-topo p:not(.loja) {
+  color: var(--texto-suave);
+  font-size: 0.94rem;
+}
+
+.painel .botao[data-acao='ir'] {
+  background: var(--cor-loja);
+}
+
+.fatos {
+  grid-template-columns: 76px minmax(0, 1fr);
+  gap: 12px;
+  font-size: 0.96rem;
+}
+
+.fatos dt {
+  margin: 0;
+  padding-top: 2px;
+}
+
+.fatos small {
+  display: block;
+  color: var(--texto-suave);
+  font-size: 0.88rem;
+  line-height: 1.45;
+  margin-top: 2px;
+}
+
+.painel ol,
+.exigencias {
+  padding-left: 20px;
+  display: grid;
+  gap: 7px;
+  margin-top: -10px;
+}
+
+.painel ol li::marker {
+  color: var(--texto-suave);
+}
+
+.exigencias {
+  list-style: disc;
+}
+
+.ate-comecar {
+  color: var(--texto-suave);
+}
+
+.ate-comecar strong {
+  display: block;
+  color: var(--texto);
+  font-size: 2rem;
+  line-height: 1.1;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.conferencia {
+  border-top: 1px solid var(--borda);
+  padding-top: 16px;
+  font-size: 0.92rem;
+  display: grid;
+  gap: 4px;
+  color: var(--texto-suave);
+}
+
+.conferencia h3 {
+  color: var(--texto);
+}
+
+.conferencia a {
+  padding-block: 9px;
+  color: var(--texto);
+}
+
+.suave {
+  color: var(--texto-suave);
+  font-size: 0.92rem;
+}
+
+#filtros h2 {
+  padding-block: 4px 0;
+  font-size: 1.3rem;
+}
+
+#filtros .largura-total {
+  position: sticky;
+  bottom: 12px;
+}
+
+#aviso {
+  position: fixed;
+  inset: auto 12px 90px;
+  z-index: 20;
+  background: var(--texto);
+  color: var(--fundo);
+  border-radius: 12px;
+  padding: 8px 8px 8px 16px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 8px;
+  align-items: center;
+  font-weight: 500;
+  font-size: 0.95rem;
+  box-shadow: 0 8px 30px #000a;
+}
+
+#aviso span {
+  flex: 1 1 150px;
+  overflow-wrap: anywhere;
+  padding-block: 6px;
+}
+
+#aviso button {
+  border: 0;
+  background: #0f101314;
+  border-radius: 8px;
+  min-height: 44px;
+  padding: 6px 14px;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+dialog #aviso {
+  bottom: 16px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  dialog[open] {
+    animation: sobe 0.2s ease-out;
+  }
+
+  @keyframes sobe {
+    from {
+      transform: translateY(40px);
+      opacity: 0;
+    }
+  }
+}
+
+@media (min-width: 980px) {
+  dialog {
+    width: 500px;
+    height: 100dvh;
+    max-height: none;
+    margin: 0 0 0 auto;
+    border-radius: 0;
+  }
+
+  .painel {
+    padding: 24px 26px 36px;
+    min-height: 100%;
+  }
+
+  .painel-foto {
+    margin: -24px -26px 0;
+  }
+
+  #aviso {
+    inset: auto auto 24px 50%;
+    translate: -50%;
+    min-width: 380px;
+    max-width: 620px;
+  }
+
+  dialog #aviso {
+    inset: auto 24px 24px auto;
+    translate: none;
+    min-width: 0;
+    width: 440px;
+  }
+}
+
+@media (min-width: 980px) and (prefers-reduced-motion: no-preference) {
+  dialog[open] {
+    animation-name: entra;
+  }
+
+  @keyframes entra {
+    from {
+      transform: translateX(50px);
+      opacity: 0;
+    }
+  }
+}

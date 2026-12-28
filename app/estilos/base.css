@@ -1,0 +1,309 @@
+:root {
+  color-scheme: dark;
+
+  --fundo: #0f1013;
+  --superficie: #191b20;
+  --superficie-realce: #23262d;
+  --borda: #272a31;
+  --texto: #f3f4f6;
+  --texto-suave: #a4aab5;
+  --cor-loja: #a4aab5;
+}
+
+[data-plataforma='steam'] {
+  --cor-loja: #66c0f4;
+}
+
+[data-plataforma='epic'] {
+  --cor-loja: #fff;
+}
+
+[data-plataforma='gog'] {
+  --cor-loja: #c48bff;
+}
+
+[data-plataforma='amazon'] {
+  --cor-loja: #ffab2e;
+}
+
+[data-plataforma='android'] {
+  --cor-loja: #3ddc84;
+}
+
+[data-plataforma='ios'] {
+  --cor-loja: #b9c4d6;
+}
+
+[data-plataforma='playstation'] {
+  --cor-loja: #6c9dff;
+}
+
+[data-plataforma='xbox'] {
+  --cor-loja: #8fd14f;
+}
+
+[data-plataforma='microsoft'] {
+  --cor-loja: #f2d14c;
+}
+
+[data-plataforma='nintendo'] {
+  --cor-loja: #ff6470;
+}
+
+[data-plataforma='ubisoft'] {
+  --cor-loja: #9aa4ff;
+}
+
+[data-plataforma='ea'] {
+  --cor-loja: #ff8c5a;
+}
+
+[data-plataforma='indiegala'] {
+  --cor-loja: #34cfc6;
+}
+
+[data-plataforma='itch'] {
+  --cor-loja: #ff7fa3;
+}
+
+[data-plataforma='drm-free'] {
+  --cor-loja: #c6d46b;
+}
+
+[data-plataforma='outro'] {
+  --cor-loja: #a4aab5;
+}
+
+* {
+  box-sizing: border-box;
+  min-width: 0;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+html {
+  background: var(--fundo);
+  scroll-padding-bottom: 90px;
+}
+
+body {
+  margin: 0;
+  background: var(--fundo);
+  color: var(--texto);
+  font:
+    400 16px/1.5 Figtree,
+    system-ui,
+    sans-serif;
+  overflow-x: clip;
+  padding-bottom: 78px;
+}
+
+h1,
+h2,
+h3,
+p,
+ul,
+ol,
+dl,
+dd,
+fieldset {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+ul {
+  list-style: none;
+}
+
+h1 {
+  font-size: clamp(1.55rem, 1.25rem + 1.3vw, 2.2rem);
+  line-height: 1.15;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+h2 {
+  font-size: 1.2rem;
+  line-height: 1.25;
+  font-weight: 650;
+}
+
+h3 {
+  font-size: 1rem;
+  line-height: 1.3;
+  font-weight: 600;
+}
+
+a {
+  color: inherit;
+}
+
+svg {
+  display: block;
+}
+
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+button,
+a,
+select,
+input,
+summary,
+.estante,
+label {
+  -webkit-tap-highlight-color: transparent;
+}
+
+:focus-visible {
+  outline: 2px solid var(--texto);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+main:focus {
+  outline: 0;
+}
+
+.pular {
+  position: absolute;
+  left: -999px;
+}
+
+.pular:focus {
+  left: 8px;
+  top: 8px;
+  background: var(--superficie);
+  padding: 10px;
+  z-index: 9;
+}
+
+.limite,
+.topo-conteudo,
+.corpo,
+.vitrine-conteudo {
+  max-width: 1360px;
+  margin-inline: auto;
+  padding-inline: 16px;
+}
+
+.abas svg,
+.botao svg,
+.botao-secundario svg,
+.marcar svg,
+.busca svg,
+.fechar svg,
+.fonte h3 svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.9;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  flex: none;
+}
+
+.faixa {
+  padding: 14px 0 6px;
+}
+
+.faixa p {
+  margin-top: 6px;
+  max-width: 62ch;
+  color: var(--texto-suave);
+}
+
+.pagina {
+  padding-block: 16px 40px;
+  display: grid;
+  gap: 18px;
+}
+
+.pagina > h2 {
+  margin-top: 14px;
+}
+
+.pagina > .segmentos {
+  border-bottom: 1px solid var(--borda);
+}
+
+select {
+  height: 44px;
+  border: 0;
+  border-radius: 10px;
+  background: var(--superficie);
+  padding: 0 10px;
+  font-size: 16px;
+  color: var(--texto);
+  text-overflow: ellipsis;
+  max-width: 100%;
+}
+
+.carregando {
+  padding: 40px 16px;
+  text-align: center;
+  color: var(--texto-suave);
+}
+
+.vazio {
+  padding: 36px 0;
+  max-width: 520px;
+}
+
+.vazio p {
+  margin: 6px 0 16px;
+  color: var(--texto-suave);
+}
+
+dl {
+  display: grid;
+  gap: 2px;
+  font-size: 0.93rem;
+}
+
+dt {
+  color: var(--texto-suave);
+  font-size: 0.86rem;
+  margin-top: 6px;
+}
+
+@media (min-width: 980px) {
+  html {
+    scroll-padding-bottom: 0;
+  }
+
+  body {
+    padding-bottom: 0;
+  }
+
+  .limite,
+  .topo-conteudo,
+  .corpo,
+  .vitrine-conteudo {
+    padding-inline: 32px;
+  }
+
+  .corpo {
+    padding-bottom: 64px;
+  }
+
+  .faixa {
+    padding: 26px 0 10px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}
