@@ -13,6 +13,23 @@ Feito por [RonaldPaiva-Dev](https://github.com/RonaldPaiva-Dev).
 
 O resgate é sempre seu. O app não entra em contas nem pega jogos sozinho.
 
+## Baixar
+
+Os arquivos ficam na página da [versão mais recente](https://github.com/RonaldPaiva-Dev/FreeGameSpotter/releases/latest).
+
+| Sistema                     | Arquivo                                   |
+| --------------------------- | ----------------------------------------- |
+| Android 7.0 ou mais novo    | `FreeGameSpotter-<versão>.apk`            |
+| Windows 10 ou 11 de 64 bits | `FreeGameSpotter-Instalador-<versão>.exe` |
+
+O instalador do Windows não tem assinatura digital, então o sistema pode mostrar um alerta. Para conferir o arquivo, compare o SHA-256 dele com o que está na página da versão:
+
+```powershell
+Get-FileHash "FreeGameSpotter-Instalador-<versão>.exe"
+```
+
+No Android, instale por cima da versão anterior para atualizar sem perder o que você salvou.
+
 ## Abrir no navegador
 
 ```sh
